@@ -1,10 +1,4 @@
-### Hi there 👋, I'm Maya.
-
-
-- https://mayaclinton.com/
-- 🔭 I’ve recently worked on an event impact analysis tool called AfterParty
-- 🌱 I’m currently learning React.js, Node.js, Java.
-- 😄 Pronouns: she/her
+https://mayaclinton.com/
 
 <!--
 - 👯 I’m looking to collaborate on ...
